@@ -1,5 +1,3 @@
-![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
-
 ### rDQ Data Quality
 The project to create rDataQuality is due to begin in August 2017. The objectives are to:
 
@@ -17,5 +15,7 @@ Please see pages:
 * [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
 * [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)
 * [rDataQuality Requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements)
+
+![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
 
 more documents to follow...
