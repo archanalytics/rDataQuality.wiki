@@ -12,4 +12,4 @@
 ![rDQ process with data quality management and cleaning](https://drive.google.com/open?id=0B6u0G5X7Iye7VHFoY29wVkVMLVk)
 [rDQ process with data quality management and cleaning](https://drive.google.com/open?id=0B6u0G5X7Iye7VHFoY29wVkVMLVk)
 
-![qw]([[https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true]])
+![qw](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
