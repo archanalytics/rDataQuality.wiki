@@ -12,7 +12,7 @@ The project team will comprise 3 or 4 R coders, a mixture of junior and experien
 
 Please see pages:
 * [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
-* rDataQuality Project Phases
+* [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)rDataQuality Project Phases
 * rDataQuality Requirements
 
 more documents to follow...
