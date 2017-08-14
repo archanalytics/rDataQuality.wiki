@@ -1,7 +1,7 @@
 ### rDQ Data Quality
 The project to create rDataQuality is due to begin in August 2017. The objectives are to:
 
-* create an application that allows anyone to easily define data quality rules for one or more processes, to test the quality of data used in the process against these rules, and to monitor and report on the quality on an ongoing basis.
+* create an application that allows anyone to easily define data quality rules for one or more process or function, to test the quality of data used in the process against these rules, and to monitor and report on the quality on an ongoing basis.
 * allow data used in a processes to be automatically cleaned, so that the performance of processes is improved
 * provide the data quality capabilities free of charge, on an open source license
 * make the application widely accessible, by making it a freely downloadable package in R, a statistical language popular with data scientists worldwide
