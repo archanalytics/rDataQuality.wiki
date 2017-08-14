@@ -9,5 +9,5 @@
 ***
 
 ### rDQ Scenario 3 - Business process with data quality management and cleaning
-![rDQ process with data quality management and cleaning](https://drive.google.com/open?id=0B6u0G5X7Iye7VHFoY29wVkVMLVk)
-[view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
+![rDQ process with data quality management and cleaning](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
+[view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
