@@ -1,6 +1,6 @@
 ### rDQ Scenario 1 - Business process with no data quality management
 ![rDQ business process](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
-[view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
+> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
 ***
 
 ### rDQ Scenario 2 - Business process with data quality management
