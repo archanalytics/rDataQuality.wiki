@@ -1,6 +1,7 @@
 ![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
 
-**rDQ Data Quality **- The project to create rDataQuality is due to begin in August 2017. The objectives are to:
+###rDQ Data Quality
+The project to create rDataQuality is due to begin in August 2017. The objectives are to:
 
 * create an application that allows anyone to easily define data quality rules for one or more processes, to test the quality of data used in the process against these rules, and to monitor and report on the quality on an ongoing basis.
 * allow data used in a processes to be automatically cleaned, so that the performance of processes is improved
