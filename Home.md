@@ -24,4 +24,4 @@ more documents to follow...</td>
 <tr>
 <table>
 
-
+![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
