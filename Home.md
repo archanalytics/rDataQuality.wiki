@@ -14,4 +14,4 @@ For more information please review the rDQ [design](https://github.com/archanaly
 
 The project team is currently 5 people, a mixture of R learners and experienced coders who use R in their day-to-day work, and who see the need for an out-the-box data quality solution. There are also several 'advisors' helping us, people with real-world expertise leading data quality initiatives in global organisations. 
 > rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/Contact) for more information.
-![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
+
