@@ -12,15 +12,15 @@ The project leader is David Twaddell ([linkedin](https://www.linkedin.com/in/dav
 
 The project team will comprise 3 or 4 R coders, a mixture of junior and experienced coders. There will also be 2 or more advisors, with advanced expertise implementing data quality in global organisations. 
 
-Please see pages:
-* [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
-* [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)
-* [rDataQuality Requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements)
+
 
 
 more documents to follow...</td>
 <td>
-ggg
+Please see pages:
+* [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
+* [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)
+* [rDataQuality Requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements)
 </td>
 <tr>
 <table>
