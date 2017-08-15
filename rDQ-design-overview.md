@@ -1,0 +1,39 @@
+### DQ user stories
+The three user stories below, captured in the diagrams, illustrate a process  that uses data, and also the risks that the process does something wrong because of poorly managed data quality. The process can be anything from an operational process, a decision process, a performance report, a mathematical/predictive model, etc. 
+
+In the first story, there is no data quality monitoring, and no awareness of the quality of data. The process is therefore at risk that bad data will negatively affect the process outputs. This is a very bad place to be!
+
+The second story shows how a _quality control_ can be implemented at the point where data is used in the process. This is much better because now the process owner is aware of quality issues and can take action accordingly.
+
+Note that quality controls can be introduced anywhere in the data flow, and the closer to the creation of data the better. But unless the data you use comes with trustworthy guarentees, it is always a good idea to test the quality of important data before you use it.
+
+The third story shows the addition of a _data cleaning process_, where data recognised as bad or poor quality is automatically cleaned or replaced with good data, based on certain cleaning rules stored in the rDQ engine. This is the best place to be because now the process can work correctly and produce reliable outputs.
+
+rDQ application architecture
+rDQ implements a set of modules that provide the data quality configuration, monitoring, and cleaning tools necessary to support the second and third stories. rDQ goes further still, providing sophisticaed tools to a data quality manager, such as dashboards and reports that monitor quality over time, anbd provide intelligent alerts to situations demanding specific attention.
+
+### rDQ technical architecture
+rDQ's architecture is very simple. The entire rDQ application can be downloaded (free) to a computer, a PC or server, and run in single-user mode. From there it can be connected to, and monitor the quality of, unlimited processes and datastores. The application is built entirely in R, using only standard open source packages. The only technical pre-requisite is to have R installed on the computer. The **R language** has rapidly grown in popularity over the last few years, certainly in the data science and analyitics fields, and it runs on Windows and Unix, and possibly on other operating systems. rDQ implementation and updates are handled within R itself. 
+
+### rDQ configuration
+rDQ's flexible paramaterisation and configurability allows it to connect to and monitor pretty much any dataset, including flat files, database files, and datasets stored in bigdata clouds or lakes. You can deploy it for all your data quality needs.
+
+### rDQ frontend / backend
+rDQ has a front-end user interface developed in Shiny, which provides the dashboarding and some other capabilities. However all of the data quality functions can be used directly in the R environment, for real-time analysis of data quality. rDQ can also be integrated with automated / scheduled jobs, directly into your R functions and code. It can also be 'wrapped' and integrated into non-R environments. This enables you to utilise the power of rDQ in pretty much any situation.
+
+### Advanced rDQ
+The second and third stages of rDQ development will introduce multi-user capabilities, application performance monitoring, and other features that are more likely to be of interest to larger scale deployments. It is likely that we will need some commercial support on these stages of the project, and so a few of these more advanced features are likely to be made available on a paid basis. **But** we are 100% commited to keeping the core rQD application _completely and utterly free for all time_.
+
+### rDQ Scenario 1 - Business process with no data quality management
+![rDQ business process](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
+> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
+***
+
+### rDQ Scenario 2 - Business process with data quality management
+![rDQ process with data quality management](https://github.com/archanalytics/dataquality/blob/master/Process-dq.JPEG?raw=true)
+> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-dq.JPEG?raw=true)
+***
+
+### rDQ Scenario 3 - Business process with data quality management and cleaning
+![rDQ process with data quality management and cleaning](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
+> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
