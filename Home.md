@@ -6,15 +6,12 @@
 * create an application that allows anyone to easily define data quality rules for one or more process or function, to test the quality of data used in the process against these rules, and to monitor and report on the quality on an ongoing basis.
 * allow data used in a processes to be automatically cleaned, so that the performance of processes is improved
 * make the application widely accessible, by making it a freely downloadable package in R, a statistical language popular with data scientists worldwide
-
-The project team is currently 4 people, a mixture of R learners and experienced coders. There are also several 'advisors' helping us, people with real-world expertise leading data quality initiatives in global organisations. 
 </td>
 </tr>
 </table>
 
-Please see pages:
-* [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
-* [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)
-* [rDataQuality Requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements)
+For more information please review the rDQ [design](https://github.com/archanalytics/dataquality/wiki/rDQ-design) and the [project stages](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases) pages. For more detailed information you can review the [application requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements) page.
+
+The project team is currently 5 people, a mixture of R learners and experienced coders who use R in their day-to-day work, and who see the need for an out-the-box data quality solution. There are also several 'advisors' helping us, people with real-world expertise leading data quality initiatives in global organisations. 
 > rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/Contact) for more information.
 ![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
