@@ -19,7 +19,8 @@ Please see pages:
 
 
 more documents to follow...</td>
-<td>![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
+<td>
+![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
 </td>
 <tr>
 <table>
