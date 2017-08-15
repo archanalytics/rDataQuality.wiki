@@ -12,6 +12,6 @@
 
 For more information please review the rDQ [design](https://github.com/archanalytics/dataquality/wiki/rDQ-design) and the [project stages](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases) pages. For more detailed information you can review the [application requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements) page.
 
-The project team is currently 5 people, a mixture of R learners and experienced coders who use R in their day-to-day work, and who see the need for an out-the-box data quality solution. There are also several 'advisors' helping us, people with real-world expertise leading data quality initiatives in global organisations. 
+The project development team is currently 5 people, a mixture of R learners and experienced coders who use R in their day-to-day work, and who see the need for an out-the-box data quality solution. Plus one or two 'advisors', people with real-world expertise leading data quality initiatives in global organisations. 
 > rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/Contact) for more information.
 
