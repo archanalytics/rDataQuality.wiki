@@ -1,4 +1,4 @@
 The rDQ discussion forum is hosted by nabble here: 
-<a id="nabblelink" href="http://rdataquality.14128.n8.nabble.com/">rDataQuality</a>. Feel free to register and send your questions and comments to the group!
+<a id="nabblelink" href="http://rdataquality.14128.n8.nabble.com/">rDataQuality</a>. Feel free to register and send your questions and comments to the group. Bear in mind the group only very recently started, in August 2017, so it will still be pretty quiet in there.
 
 This site is maintained by project leader David Twaddell. If you would like more information about participating in development please contact me via [linkedin](https://www.linkedin.com/in/davidtwaddell/). rDQ developers contribute time to the project on a part-time basis, but we are all **passionate** about building the best data quality tool for R out there, maybe even the best open source DQ tool, _period_!
