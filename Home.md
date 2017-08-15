@@ -7,20 +7,11 @@
 * allow data used in a processes to be automatically cleaned, so that the performance of processes is improved
 * make the application widely accessible, by making it a freely downloadable package in R, a statistical language popular with data scientists worldwide
 
-
-The project leader is David Twaddell ([linkedin](https://www.linkedin.com/in/davidtwaddell/)). 
-
 The project team will comprise 3 or 4 R coders, a mixture of junior and experienced coders. There will also be 2 or more advisors, with advanced expertise implementing data quality in global organisations. 
-
-
-
 
 more documents to follow...</td>
 <td>
-Please see pages:
-* [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
-* [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)
-* [rDataQuality Requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements)
+lkj
 </td>
 </tr>
 </table>
