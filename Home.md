@@ -19,10 +19,12 @@ more documents to follow...</td>
 <td>
 ddd
 </td>
-<tr>
-<table>
+</tr>
+</table>
+
 Please see pages:
 * [rDataQuality Design](https://github.com/archanalytics/dataquality/wiki/rDQ-design)
 * [rDataQuality Project Phases](https://github.com/archanalytics/dataquality/wiki/rDQ-project-phases)
 * [rDataQuality Requirements](https://github.com/archanalytics/dataquality/wiki/rDQ-requirements)
+
 ![](https://github.com/archanalytics/dataquality/blob/master/rDQComponents.PNG?raw=true)
