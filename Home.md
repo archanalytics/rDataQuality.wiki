@@ -7,11 +7,10 @@
 * allow data used in a processes to be automatically cleaned, so that the performance of processes is improved
 * make the application widely accessible, by making it a freely downloadable package in R, a statistical language popular with data scientists worldwide
 
-The project team will comprise 3 or 4 R coders, a mixture of junior and experienced coders. There will also be 2 or more advisors, with advanced expertise implementing data quality in global organisations. 
-
-more documents to follow...</td>
+The project team is currently 4 people, a mixture of R learners and experienced coders. There are also several 'advisors' helping us, people with real-world expertise leading data quality initiatives in global organisations. 
+</td>
 <td>
-lkj
+> rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/Contact) for more information.
 </td>
 </tr>
 </table>
