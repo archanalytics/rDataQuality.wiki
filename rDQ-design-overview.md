@@ -13,6 +13,7 @@ rDQ application architecture
 rDQ implements a set of modules that provide the data quality configuration, monitoring, and cleaning tools necessary to support the second and third stories. rDQ goes further still, providing sophisticaed tools to a data quality manager, such as dashboards and reports that monitor quality over time, anbd provide intelligent alerts to situations demanding specific attention.
 
 ### rDQ technical architecture
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG)
 rDQ's architecture is very simple. The entire rDQ application can be downloaded (free) to a computer, a PC or server, and run in single-user mode. From there it can be connected to, and monitor the quality of, unlimited processes and datastores. The application is built entirely in R, using only standard open source packages. The only technical pre-requisite is to have R installed on the computer. The **R language** has rapidly grown in popularity over the last few years, certainly in the data science and analyitics fields, and it runs on Windows and Unix, and possibly on other operating systems. rDQ implementation and updates are handled within R itself. 
 
 ### rDQ configuration
