@@ -1,4 +1,5 @@
 ### rDQ Data Quality
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogo1.png)
 <table>
 <tr>
 <td>The project to create rDataQuality is due to begin in August 2017. The objectives are to:
