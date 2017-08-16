@@ -2,6 +2,9 @@
 ***
 The project will be delivered in three phases:
 
-* Phase 1 - base functionality - provides a complete set of powerful DQ capabilities, freely available under open source license. _Scheduled for 2017 Q4 - 2018 Q1_
-* Phase 2 - advanced functionality - builds on phase 1 and introduces more advanced reporting and alerting capabilities. _Scheduled for 2018 Q2-3_
-* Phase 3 - final phase - introduces performance monitoring and multi-user support. _Scheduled for 2018 Q3-4_
+* Stage 1 - base functionality - provides a complete set of powerful DQ capabilities, freely available under open source license. _Scheduled for 2017 Q4 - 2018 Q1_
+* Stage 2 - advanced functionality - builds on phase 1 and introduces more advanced reporting and alerting capabilities. _Scheduled for 2018 Q2-3_
+* Stage 3 - final phase - 'enterprise edition' - introduces performance monitoring and multi-user support. _Scheduled for 2018 Q3-4_
+
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG)
+> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG?raw=true)
