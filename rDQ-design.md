@@ -1,1 +1,1 @@
-A placeholder page for user interface designs, algorithm designs, data models, and any other design documents. First up will be the user interface design, andthe data model, both to be completed by the end of August. UI design may be accompanied by a working Shiny skeleton app.
+A placeholder page for user interface designs, algorithm designs, data models, and any other design documents. First up will be the **user interface** design, and the **data model**, both to be completed by the end of August. UI design may be accompanied by a working Shiny skeleton app.
