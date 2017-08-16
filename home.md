@@ -1,4 +1,4 @@
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](https://github.com/archanalytics/rDataQuality/wiki/rDQ-architecture-&-design)｜[design](https://github.com/archanalytics/rDataQuality/wiki/rDQ-architecture-&-design)｜[project](./rDQ-project-phases)｜[documentation](https://github.com/archanalytics/rDataQuality/wiki/rDQ-architecture-&-design)｜[contact](./Contact)｜
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./design)｜[project](./rDQ-project-phases)｜[documentation](./rDQ-documentation)｜[contact](./Contact)
 ***
 <table>
 <tr>
