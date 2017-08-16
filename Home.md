@@ -1,5 +1,4 @@
-[rDQ home](./wiki)｜[contact](./Contact)｜ 
-
+[rDQ home](./wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](./DQ-architecture-&-design)｜[project](./rDQ-project-phases)
 <table>
 <tr>
 <td>The project to create rDataQuality is due to begin in August 2017. The objectives are to:
