@@ -25,8 +25,8 @@ rDQ's flexible paramaterisation and configurability allows it to connect to and 
 ### rDQ frontend / backend
 rDQ has a front-end user interface developed in the R package Shiny. This provides the user access to all the component functionality, including dashboarding and some other capabilities. However all of the data quality functions can be used directly in the R environment, allowing rDQ to be integrated with other applications jobs. Functions can also be 'wrapped' for integration into non-R environments. In other words, you can utilise the power of rDQ in pretty much any situation.
 
-### Advanced rDQ
-The second stage of rDQ implementation delivers advanced quality management and reporting. The third stage introduces  multi-user capabilities, application performance monitoring, and other features that are more likely to be of interest to larger scale deployments. Stage 3 is the rDQ Enterprise Edition. It is likely that the enterprise edition will need commercial support, and will therefore be made available on a paid basis. **But** we are 100% commited to keeping the core rQD application, delivered in stages 1 and 2, _completely free for all time_.
+### rDQ Enterprise Edition
+The planned third stage introduces  multi-user capabilities, application performance monitoring, and other features that are more likely to be of interest to larger scale deployments. Stage 3 is the rDQ Enterprise Edition. It is likely that the enterprise edition will need commercial support, and will therefore be made available on a paid basis. **But** we are 100% commited to keeping the core rQD application, delivered in stages 1 and 2, _completely free for all time_.
 
 ### rDQ Scenario 1 - Business process with no data quality management
 ![rDQ business process](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
