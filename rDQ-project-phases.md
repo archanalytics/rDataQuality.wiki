@@ -1,6 +1,6 @@
 ![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](https://github.com/archanalytics/rDataQuality/wiki/rDQ-architecture-&-design)｜[project](./rDQ-project-phases)
 ***
-The project will be delivered in three phases:
+The project will be delivered in three stages:
 
 * Stage 1 - base functionality - provides a complete set of powerful DQ capabilities, freely available under open source license. _Scheduled for 2017 Q4 - 2018 Q1_
 * Stage 2 - advanced functionality - builds on phase 1 and introduces more advanced reporting and alerting capabilities. _Scheduled for 2018 Q2-3_
