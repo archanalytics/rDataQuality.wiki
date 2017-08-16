@@ -1,4 +1,4 @@
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-phases)｜[documentation](./rDQ-documentation)｜[contact](./Contact)
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-implementation-stages)｜[documentation](./rDQ-documentation)｜[contact](./Contact)
 ***
 Placeholder page for user and technical documentation.
 
