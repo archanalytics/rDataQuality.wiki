@@ -1,4 +1,4 @@
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](./DQ-architecture-&-design)｜[project](./rDQ-project-phases)
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](https://github.com/archanalytics/rDataQuality/wiki/rDQ-architecture-&-design)｜[project](./rDQ-project-phases)
 ***
 Coders follow a simple set of guideliness and coding standards, designed to help the R team work together in harmony. All code submitted will be peer-reviewed against this set of guidelines. The guidelines we use is the so-called [Google R Style Guide](https://google.github.io/styleguide/Rguide.xml).
 
