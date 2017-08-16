@@ -6,5 +6,6 @@ The project will be delivered in three phases:
 * Stage 2 - advanced functionality - builds on phase 1 and introduces more advanced reporting and alerting capabilities. _Scheduled for 2018 Q2-3_
 * Stage 3 - final phase - 'enterprise edition' - introduces performance monitoring and multi-user support. _Scheduled for 2018 Q3-4_
 
+The component architecture diagram shows what features are planned at each stage:
 ![](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG)
 > [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG?raw=true)
