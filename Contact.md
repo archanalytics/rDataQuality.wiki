@@ -1,5 +1,5 @@
 ![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](./wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](./DQ-architecture-&-design)｜[project](./rDQ-project-phases)
-
+***
 The rDQ discussion forum is hosted by nabble here: <a id="nabblelink" href="http://rdataquality.14128.n8.nabble.com/">rDataQuality</a>. Feel free to register and send your questions and comments to the group. Bear in mind the group only very recently started, in August 2017, so it will still be pretty quiet in there. But if you have a question about implementing data quality capabilities into your R project or application, or comments on the [designs](https://github.com/archanalytics/rDataQuality/wiki/rDQ-design) we have published, the project team will be delighted to hear about it.
 
 This site is maintained by project leader David Twaddell. If you would like more information about using rDQ, or participating in development, please make contact initially via [linkedin](https://www.linkedin.com/in/davidtwaddell/). rDQ developers contribute their valuable time to the project on a part-time basis, mainly because we are all **passionate** about building the best data quality tool for R out there, maybe even the best open source DQ tool, _period_!
