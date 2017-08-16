@@ -37,6 +37,6 @@ The second and third stages of rDQ development will introduce multi-user capabil
 > [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-dq.JPEG?raw=true)
 ***
 
-### rDQ Scenario 3 - Business process with data quality management and cleaning
-![rDQ process with data quality management and cleaning](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
-> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-dq-clean.JPEG?raw=true)
+### rDQ Scenario 3 - Business process with data quality management, transformation and cleaning
+![rDQ process with data quality management, transformation and cleaning](https://github.com/archanalytics/rDataQuality/blob/master/rdq_transform.PNG?raw=true)
+> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/rdq_transform.PNG?raw=true)
