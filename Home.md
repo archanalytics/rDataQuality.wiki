@@ -5,7 +5,7 @@
 
 * create an application that allows anyone to easily define data quality rules for one or more process or function, to test the quality of data used in the process against these rules, and to monitor and report on the quality on an ongoing basis.
 * allow data used in a processes to be automatically cleaned, so that the performance of processes is improved
-* make the application widely accessible, by making it a freely downloadable package in R, a statistical language popular with data scientists worldwide. See rDQ license: [GNU Lesser General Public License version 3](https://opensource.org/licenses/LGPL-3.0).
+* make the application widely accessible, by making it a freely downloadable package in R, a statistical language popular with data scientists worldwide. See rDQ license: [GNU General Public License version 3](https://www.gnu.org/licenses/gpl.html).
 </td>
 </tr>
 </table>
