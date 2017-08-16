@@ -1,4 +1,3 @@
-### rDQ Data Quality
 ![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogo1.png)
 <table>
 <tr>
