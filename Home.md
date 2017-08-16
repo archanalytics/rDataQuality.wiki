@@ -1,3 +1,4 @@
+[rDQ home](./Contact) [contact us](https://github.com/archanalytics/rDataQuality/wiki/Contact) 
 ![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogo1.png)
 <table>
 <tr>
