@@ -1,0 +1,1 @@
+A placeholder page for user interface designs, algorithm designs, and any other design documents. First up will be the user interface design, to be completed by the end of August. May be accompanied by a working Shiny skeleton app.
