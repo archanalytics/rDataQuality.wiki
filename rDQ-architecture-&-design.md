@@ -1,4 +1,4 @@
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](./DQ-architecture-&-design)｜[project](./rDQ-project-phases)
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[contact](./Contact)｜[dev guide](./Development-guidelines)｜[design](https://github.com/archanalytics/rDataQuality/wiki/rDQ-architecture-&-design)｜[project](./rDQ-project-phases)
 ***
 ### DQ user stories
 The three user stories below, captured in the diagrams, illustrate a process  that uses data, and also the risks that the process does something wrong because of poorly managed data quality. The process can be anything from an operational process, a decision process, a performance report, a mathematical/predictive model, etc. 
