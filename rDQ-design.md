@@ -1,1 +1,3 @@
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-phases)｜[documentation](./rDQ-documentation)｜[contact](./Contact)
+***
 A placeholder page for user interface designs, algorithm designs, data models, and any other design documents. First up will be the **user interface** design, and the **data model**, both to be completed by the end of August. UI design may be accompanied by a working Shiny skeleton app.
