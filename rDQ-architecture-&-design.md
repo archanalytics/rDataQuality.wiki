@@ -9,7 +9,7 @@ The second story shows how a _quality control_ can be implemented at the point w
 
 Note that quality controls can be introduced anywhere in the data flow, and the closer to the creation of data the better. But unless the data you use comes with trustworthy guarentees, it is always a good idea to test the quality of important data before you use it.
 
-The third story shows the addition of a _data cleaning process_, where data recognised as bad or poor quality is automatically cleaned or replaced with good data, based on certain cleaning rules stored in the rDQ engine. This is the best place to be because now the process can work correctly and produce reliable outputs.
+The third story shows the addition of a _data transformation and cleaning process_, where data recognised as bad or poor quality is automatically cleaned or replaced with good data, based on certain cleaning rules stored in the rDQ engine. This is the best place to be because now the process can work correctly and produce reliable outputs. This module can also be used to move and transform data into new datasets.
 
 ### rDQ application architecture
 rDQ implements a set of modules that provide the data quality configuration, monitoring, and cleaning tools necessary to support the second and third stories. rDQ goes further still, providing sophisticaed tools to a data quality manager, such as dashboards and reports that monitor quality over time, anbd provide intelligent alerts to situations demanding specific attention.
