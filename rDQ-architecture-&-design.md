@@ -1,3 +1,4 @@
+![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogo1.png)
 ### DQ user stories
 The three user stories below, captured in the diagrams, illustrate a process  that uses data, and also the risks that the process does something wrong because of poorly managed data quality. The process can be anything from an operational process, a decision process, a performance report, a mathematical/predictive model, etc. 
 
