@@ -1,4 +1,4 @@
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-stages)｜[documentation](./rDQ-documentation)｜[contact](./how-to-contact-the-team)
+![](https://github.com/archanalytics/rDataQuality/blob/master/images/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-stages)｜[documentation](./rDQ-documentation)｜[contact](./how-to-contact-the-team)
 ***
 The project will be delivered in three stages:
 
