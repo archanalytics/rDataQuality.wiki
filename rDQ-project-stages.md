@@ -7,5 +7,5 @@ The project will be delivered in three stages:
 * Stage 3 - final phase - 'enterprise edition' - introduces performance monitoring and multi-user support. _Scheduled for 2018 Q3-4_ Likely to be a commercial edition, assuming we get this far!
 
 The component architecture diagram shows what features are planned at each stage:
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG)
-> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/rDQComponents.PNG?raw=true)
+![](https://github.com/archanalytics/rDataQuality/blob/master/images/rDQComponents.PNG)
+> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/images/rDQComponents.PNG?raw=true)
