@@ -1,4 +1,4 @@
-![](https://github.com/archanalytics/rDataQuality/blob/master/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-stages)｜[documentation](./rDQ-documentation)｜[contact](./how-to-contact-the-team)
+![](https://github.com/archanalytics/rDataQuality/blob/master/images/rDQLogoSM.png)[rDQ home](https://github.com/archanalytics/rDataQuality/wiki)｜[architecture](./rDQ-architecture)｜[design](./rDQ-design)｜[project](./rDQ-project-stages)｜[documentation](./rDQ-documentation)｜[contact](./how-to-contact-the-team)
 ***
 ### DQ user stories
 The three user stories below, captured in the diagrams, illustrate a process  that uses data, and also the risks that the process does something wrong because of poorly managed data quality. The process can be anything from an operational process, a decision process, a performance report, a mathematical/predictive model, etc. 
@@ -29,15 +29,15 @@ rDQ has a front-end user interface developed in the R package Shiny. This provid
 The planned third stage introduces  multi-user capabilities, application performance monitoring, and other features that are more likely to be of interest to larger scale deployments. Stage 3 is the rDQ Enterprise Edition. It is likely that the enterprise edition will need commercial support, and will therefore be made available on a paid basis. **But** we are 100% commited to keeping the core rQD application, delivered in stages 1 and 2, _completely free for all time_.
 
 ### rDQ Scenario 1 - Business process with no data quality management
-![rDQ business process](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
-> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-no-dq.JPEG?raw=true)
+![rDQ business process](https://github.com/archanalytics/rDataQuality/blob/master/images/Process-no-dq.JPEG?raw=true)
+> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/images/Process-no-dq.JPEG?raw=true)
 ***
 
 ### rDQ Scenario 2 - Business process with data quality management
-![rDQ process with data quality management](https://github.com/archanalytics/dataquality/blob/master/Process-dq.JPEG?raw=true)
-> [view larger image](https://github.com/archanalytics/dataquality/blob/master/Process-dq.JPEG?raw=true)
+![rDQ process with data quality management](https://github.com/archanalytics/rDataQuality/blob/master/images/Process-dq.JPEG?raw=true)
+> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/images/Process-dq.JPEG?raw=true)
 ***
 
 ### rDQ Scenario 3 - Business process with data quality management, transformation and cleaning
-![rDQ process with data quality management, transformation and cleaning](https://github.com/archanalytics/rDataQuality/blob/master/rdq_transform.PNG?raw=true)
-> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/rdq_transform.PNG?raw=true)
+![rDQ process with data quality management, transformation and cleaning](https://github.com/archanalytics/rDataQuality/blob/master/images/rdq_transform.PNG?raw=true)
+> [view larger image](https://github.com/archanalytics/rDataQuality/blob/master/images/rdq_transform.PNG?raw=true)
