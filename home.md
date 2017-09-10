@@ -10,5 +10,5 @@ The project to create **rDataQuality** begins in August 2017. The objectives are
 For more information please review the [rDQ architecture](https://github.com/archanalytics/dataquality/wiki/rDQ-architecture), [design](https://github.com/archanalytics/dataquality/wiki/rDQ-design), [project](https://github.com/archanalytics/dataquality/wiki/rDQ-project-stages), and [documentation](https://github.com/archanalytics/dataquality/wiki/rDQ-documentation) pages.
 
 The project development team is currently 5 people, a mixture of R learners and experienced coders who use R in their day-to-day work, and who see the need for an out-the-box data quality solution. Plus one or two 'advisors', people with real-world expertise leading data quality initiatives in global organisations. 
-> rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/Contact) for more information.
+> rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/how-to-contact-the-team) for more information.
 
