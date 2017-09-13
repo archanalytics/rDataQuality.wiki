@@ -12,3 +12,5 @@ For more information please review the [rDQ architecture](https://github.com/arc
 The project development team is currently 5 people, a mixture of R learners and experienced coders who use R in their day-to-day work, and who see the need for an out-the-box data quality solution. Plus one or two 'advisors', people with real-world expertise leading data quality initiatives in global organisations. 
 > rDQ is currently seeking experienced R developers. Please [contact us](https://github.com/archanalytics/rDataQuality/wiki/how-to-contact-the-team) for more information.
 
+To view emerging application as we work on it: https://rdataquality.shinyapps.io/rdataquality/
+
